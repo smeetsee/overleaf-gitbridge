@@ -1,4 +1,4 @@
-FROM node:26.14.0-slim
+FROM node:26.15.0-slim
 
 WORKDIR /var/olgitbridge/
 RUN echo "path-exclude=/usr/share/man/*" > /etc/dpkg/dpkg.cfg.d/01_nodocs && \
